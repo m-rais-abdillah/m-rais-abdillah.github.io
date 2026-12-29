@@ -2,7 +2,7 @@
 title: "Understanding the Cross-Equatorial Pathway: How Tropical Variability Modulates the Propagation of East Asian Cold Surges into the Southern Hemisphere"
 collection: publications
 category: journal
-author:  Narizka Nanda Purwadani,  <b>Muhammad Rais Abdillah</b>,  Nining Sari Ningsih,  Erma Yulihastin, 
+author: Narizka Nanda Purwadani, <b>Muhammad Rais Abdillah</b>, Nining Sari Ningsih, Erma Yulihastin
 permalink: /publication/2026-05-01-Understanding-t
 date: 2026-05-01
 venue: 'Advances in Atmospheric Sciences'

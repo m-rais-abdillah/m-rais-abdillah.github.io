@@ -2,7 +2,7 @@
 title: "Revealing mechanism of phreatic eruptions derived by satellite- and field-based water interactions at Tangkuban Parahu Volcano, West Java, Indonesia"
 collection: publications
 category: journal
-author:  Asep Saepuloh,  Saiyidinal Futhra Ramadhan,  Edi Riawan,  <b>Muhammad Rais Abdillah</b>,  Irwan Gumilar,  Agus Mochamad Ramdhan,  Heruningtyas Desi Purnamasari,  Fattah Ghiffari,  Axel Widjanarko Sibarani,  Ricky Nelson Tambunan,  Janice Clementine Costa,  Dwina Nugraha,  Ahmad Basuki,  Kristianto Kristianto, 
+author: Asep Saepuloh, Saiyidinal Futhra Ramadhan, Edi Riawan, <b>Muhammad Rais Abdillah</b>, Irwan Gumilar, Agus Mochamad Ramdhan, Heruningtyas Desi Purnamasari, Fattah Ghiffari, Axel Widjanarko Sibarani, Ricky Nelson Tambunan, Janice Clementine Costa, Dwina Nugraha, Ahmad Basuki, Kristianto Kristianto
 permalink: /publication/2026-03-01-Revealing-mecha
 date: 2026-03-01
 venue: 'Journal of Volcanology and Geothermal Research'

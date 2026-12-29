@@ -2,7 +2,7 @@
 title: "Harnessing the Indonesia’s Banda Sea Thermal Resources Through Comprehensive OTEC Potential Study"
 collection: publications
 category: proceeding
-author:  Reza Kurniawan Harnandika,  Kevin Sahat Parsaulian,  <b>Muhammad Rais Abdillah</b>, 
+author: Reza Kurniawan Harnandika, Kevin Sahat Parsaulian, <b>Muhammad Rais Abdillah</b>
 permalink: /publication/2025-10-01-Harnessing-the-
 date: 2025-10-01
 venue: 'In the proceedings of ITB Graduate School Conference'

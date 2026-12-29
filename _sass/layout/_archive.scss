@@ -353,3 +353,42 @@
 #conference-proceedings {
   scroll-margin-top: 80px;
 }
+
+/* Former students list */
+
+.student-name {
+  font-size: 0.95em;
+  line-height: 1.35;
+  font-weight: 600;
+}
+
+.student-role {
+  display: inline-block;
+  margin-left: 0.4em;
+  padding: 0 0.5em;
+  border: 1px solid var(--global-border-color);
+  border-radius: 4px;
+  font-size: 0.75em;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.student-title,
+.student-title-id,
+.student-meta {
+  font-size: 0.82em;
+  line-height: 1.4;
+  margin-top: 0.15em;
+}
+
+.student-title-id {
+  font-style: italic;
+}
+
+.student-meta {
+  opacity: 0.8;
+}
+
+.student-degree {
+  scroll-margin-top: 80px;
+}

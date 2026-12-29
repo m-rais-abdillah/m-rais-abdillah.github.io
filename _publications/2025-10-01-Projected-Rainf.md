@@ -2,7 +2,7 @@
 title: "Projected Rainfall Trends and Variability in the Mrica Catchment under the SSP5-8.5 Scenario"
 collection: publications
 category: proceeding
-author:  Shamsul Hadi,  <b>Muhammad Rais Abdillah</b>,  Konstan Aftop Ndruru,  Wildan Arya Putra,  Farah Rizki Octavia,  Afif Asykar Amir,  Nurjanna Joko Trilaksono, 
+author: Shamsul Hadi, <b>Muhammad Rais Abdillah</b>, Konstan Aftop Ndruru, Wildan Arya Putra, Farah Rizki Octavia, Afif Asykar Amir, Nurjanna Joko Trilaksono
 permalink: /publication/2025-10-01-Projected-Rainf
 date: 2025-10-01
 venue: 'In the proceedings of ITB Graduate School Conference'

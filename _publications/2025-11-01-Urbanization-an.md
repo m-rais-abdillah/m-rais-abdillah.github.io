@@ -2,7 +2,8 @@
 title: "Urbanization and global warming impacts of Indonesia’s future capital of Nusantara on air temperature and urban heat island"
 collection: publications
 category: journal
-author:  <b>Muhammad Rais Abdillah</b>,  Rahastuti Tiara Adysti,  Winnilaswita Wijaya,  I. Dewa Junnaedhi,  Nurjanna Joko Trilaksono,  Rusmawan Suwarman,  Marzuki Marzuki,  Rahmat Hidayat,  Yahdi I. Miftahuddin,  Prawira Yudha Kombara,  Huda A. Mukhsinin, 
+selected: true
+author: <b>Muhammad Rais Abdillah</b>, Rahastuti Tiara Adysti, Winnilaswita Wijaya, I. Dewa Junnaedhi, Nurjanna Joko Trilaksono, Rusmawan Suwarman, Marzuki Marzuki, Rahmat Hidayat, Yahdi I. Miftahuddin, Prawira Yudha Kombara, Huda A. Mukhsinin
 permalink: /publication/2025-11-01-Urbanization-an
 date: 2025-11-01
 venue: 'Scientific Reports'

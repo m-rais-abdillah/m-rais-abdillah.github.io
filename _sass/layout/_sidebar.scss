@@ -194,6 +194,14 @@
 
 .sidebar .author__desktop {
   display: none;
+  // let long affiliations wrap, aligned with the text after the icon
+  white-space: normal;
+  padding-left: 1.75em;
+  text-indent: -1.75em;
+  margin-bottom: 5px;
+  i {
+    text-indent: 0;
+  }
   @media screen and (min-width: 1024px) {
     display: block;
   }

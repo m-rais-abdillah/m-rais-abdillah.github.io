@@ -1,0 +1,17 @@
+{%- comment -%} Usage: include former-students.html degree="PhD". Data: _data/former_students.yml {%- endcomment -%}
+{%- assign group = site.data.former_students | where: "degree", include.degree | group_by: "year" -%}
+{%- for y in group %}
+<div class="publication-year-group">
+<div class="publication-year">{{ y.name }}</div>
+<div class="publication-year-items">
+{%- for s in y.items %}
+<div class="publication-item">
+<div class="student-name">{{ s.name | escape }} <span class="student-role">{{ s.role }}</span></div>
+<div class="student-title">{{ s.title_en | escape }}</div>
+<div class="student-title-id" lang="id">{{ s.title_id | escape }}</div>
+<div class="student-meta">{% if s.program and s.program != "" %}{{ s.program | escape }} · {% endif %}{{ s.theme | escape }}</div>
+</div>
+{%- endfor %}
+</div>
+</div>
+{%- endfor %}

@@ -2,7 +2,7 @@
 title: "Aplikasi Sains Data Spasial untuk Lingkungan Berkelanjutan"
 collection: publications
 category: book
-author:  Anjar Dimara Sakti,  Riki Ridwana,  Kamal Nur Fauzan,  Abdullah Husna,  Prasanti Widyasih Sarli,  Wendi Harjupa,  Faizal Immaddudin Rohmat,  Muhammad Ihsan,  Fedri Rinawan,  Elprida Agustina,  Candra Wirawan Arief,  <b>Muhammad Rais Abdillah</b>,  Iqbal Fadhil, 
+author: Anjar Dimara Sakti, Riki Ridwana, Kamal Nur Fauzan, Abdullah Husna, Prasanti Widyasih Sarli, Wendi Harjupa, Faizal Immaddudin Rohmat, Muhammad Ihsan, Fedri Rinawan, Elprida Agustina, Candra Wirawan Arief, <b>Muhammad Rais Abdillah</b>, Iqbal Fadhil
 permalink: /publication/2022-01-01-Aplikasi-Sains-
 date: 2022-01-01
 venue: 'deepublish'

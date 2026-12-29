@@ -2,7 +2,7 @@
 title: "Analysis of Solar Power Plant Electricity Production in Relation to the ENSO (El Niño-Southern Oscillation) Phenomenon in Lombok Island, West Nusa Tenggara"
 collection: publications
 category: proceeding
-author:  Cindy Kezia Marbun,  Putri Mutianingsih,  Farah Rizki Octavia,  Muhammad Yusuf Nirwanda,  Nasyrah Shader Bestita,  Ivonne Milichristi Radjawane,  <b>Muhammad Rais Abdillah</b>, 
+author: Cindy Kezia Marbun, Putri Mutianingsih, Farah Rizki Octavia, Muhammad Yusuf Nirwanda, Nasyrah Shader Bestita, Ivonne Milichristi Radjawane, <b>Muhammad Rais Abdillah</b>
 permalink: /publication/2025-01-01-Analysis-of-Sol
 date: 2025-01-01
 venue: 'In the proceedings of BIO Web of Conferences'

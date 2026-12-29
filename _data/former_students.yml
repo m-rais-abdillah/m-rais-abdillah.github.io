@@ -1,0 +1,893 @@
+# Former students, imported from "local/Former students ITB Digilib.xlsx" (rows marked Yes).
+# Edit here to change what the Students page shows. role: Supervisor or Co-supervisor.
+
+- name: "Narizka Nanda Purwadani"
+  degree: "PhD"
+  year: 2026
+  program: "Earth Sciences"
+  role: "Co-supervisor"
+  theme: "Cold surges and monsoon"
+  title_en: "Influence of South China Sea surface temperature on cross-equatorial northerly surges (CENS) and rainfall along Java's north coast"
+  title_id: "Pengaruh suhu permukaan laut di Laut Cina Selatan terhadap cross-equatorial northerly surge (CENS) dan dampaknya terhadap hujan di pesisir utara Jawa"
+
+- name: "Chairul Nazli Nasution"
+  degree: "Master's"
+  year: 2026
+  program: "Earth Sciences"
+  role: "Supervisor"
+  theme: "Ocean and air-sea interaction"
+  title_en: "Surface heat fluxes during the onset and decline of marine heatwaves over the Maritime Continent"
+  title_id: "Fluks panas permukaan yang berasosiasi dengan fase pembentukan dan fase disipasi kejadian marine heatwave di Benua Maritim"
+
+- name: "Dwina Nugraha"
+  degree: "Master's"
+  year: 2026
+  program: "Earth Sciences"
+  role: "Supervisor"
+  theme: "Observation, data and prediction"
+  title_en: "Evaluation of the constructed analogue method for downscaling subseasonal-to-seasonal rainfall prediction in Indonesia"
+  title_id: "Evaluasi metode constructed analogue untuk downscaling prediksi curah hujan subseasonal-to-seasonal (S2S) di Indonesia"
+
+- name: "Eko Listiaji"
+  degree: "Master's"
+  year: 2026
+  program: "Earth Sciences"
+  role: "Supervisor"
+  theme: "Cold surges and monsoon"
+  title_en: "Classification of rainfall anomaly patterns over Java during CENS events using clustering"
+  title_id: "Klasifikasi pola anomali curah hujan di Pulau Jawa pada kejadian cross-equatorial northerly surge (CENS) menggunakan pendekatan clustering"
+
+- name: "Muhammad Hidayat"
+  degree: "Master's"
+  year: 2026
+  program: "Earth Sciences"
+  role: "Supervisor"
+  theme: "Wind and aviation weather"
+  title_en: "Characteristics of convective wind gusts at Soekarno-Hatta Airport"
+  title_id: "Karakteristik wind gust konvektif di Bandara Soekarno Hatta"
+
+- name: "Priskila Wilhelmina Yoku"
+  degree: "Master's"
+  year: 2026
+  program: "Earth Sciences"
+  role: "Supervisor"
+  theme: "Climate variability (ENSO, IOD, MJO)"
+  title_en: "Interdecadal rainfall variation in Papua and its links to global climate phenomena"
+  title_id: "Hubungan variasi curah hujan interdecadal di Papua dengan fenomena iklim global"
+
+- name: "Shamsul Hadi"
+  degree: "Master's"
+  year: 2025
+  program: "Earth Sciences"
+  role: "Supervisor"
+  theme: "Weather, climate and energy"
+  title_en: "Projected rainfall change and its impact on discharge and electricity production at the Mrica hydropower plant"
+  title_id: "Proyeksi perubahan curah hujan akibat perubahan iklim serta dampaknya terhadap debit dan produksi listrik di PLTA Mrica"
+
+- name: "Reza Kurniawan Harnandika"
+  degree: "Master's"
+  year: 2025
+  program: "Earth Sciences"
+  role: "Supervisor"
+  theme: "Weather, climate and energy"
+  title_en: "Simulated water temperature change in Lake Cirata due to the 192 MWp floating solar plant"
+  title_id: "Simulasi perubahan temperatur air Danau Cirata akibat PLTS terapung Cirata 192 MWp menggunakan General Lake Model"
+
+- name: "Kevin Sahat Parsaulian"
+  degree: "Master's"
+  year: 2025
+  program: "Earth Sciences"
+  role: "Supervisor"
+  theme: "Weather, climate and energy"
+  title_en: "Future water availability for hydropower plants in Indonesia under climate change"
+  title_id: "Analisis perubahan ketersediaan air pada pembangkit listrik tenaga air (PLTA) di Indonesia akibat perubahan iklim di masa depan"
+
+- name: "Siti Khairani Permata Sari"
+  degree: "Master's"
+  year: 2025
+  program: "Earth Sciences"
+  role: "Supervisor"
+  theme: "Weather, climate and energy"
+  title_en: "ENSO impact on electricity production at the Bakaru hydropower plant, Sulawesi, and mitigation with solar power"
+  title_id: "Dampak ENSO terhadap produksi listrik di PLTA Bakaru Sulawesi dan potensi mitigasi kekurangan listrik saat El Niño dengan pengembangan PLTS"
+
+- name: "Dendi Setiabudi"
+  degree: "Master's"
+  year: 2024
+  program: "Earth Sciences"
+  role: "Co-supervisor"
+  theme: "Climate variability (ENSO, IOD, MJO)"
+  title_en: "Extreme rainfall variation in Indonesia associated with four types of MJO propagation"
+  title_id: "Variasi curah hujan ekstrem di Indonesia yang berasosiasi dengan empat tipe propagasi Madden–Julian Oscillation"
+
+- name: "Juni Tika Simanjuntak"
+  degree: "Master's"
+  year: 2024
+  program: "Earth Sciences"
+  role: "Supervisor"
+  theme: "Cold surges and monsoon"
+  title_en: "Cold surge propagation during CENS based on vertical atmospheric structure (January 2021 case)"
+  title_id: "Propagasi cold surge pada kejadian cross-equatorial northerly surge berdasarkan struktur vertikal atmosfer (studi kasus: Januari 2021)"
+
+- name: "Selvy Yolanda"
+  degree: "Master's"
+  year: 2023
+  program: "Earth Sciences"
+  role: "Co-supervisor"
+  theme: "Cold surges and monsoon"
+  title_en: "Defining active monsoon periods in Indonesia from local rainfall and regional moisture sources"
+  title_id: "Penentuan periode aktif monsun di Indonesia berdasarkan curah hujan lokal dan sumber kelembapan regional"
+
+- name: "Narizka Nanda Purwadani"
+  degree: "Master's"
+  year: 2023
+  program: "Earth Sciences"
+  role: "Supervisor"
+  theme: "Cold surges and monsoon"
+  title_en: "Variations in CENS formation and their impact on rainfall over the western Maritime Continent"
+  title_id: "Variasi karakteristik pembentukan cross-equatorial northerly surge dan dampaknya terhadap curah hujan di Benua Maritim bagian barat"
+
+- name: "Tri Ayu Lestari"
+  degree: "Master's"
+  year: 2023
+  program: "Earth Sciences"
+  role: "Co-supervisor"
+  theme: "Cold surges and monsoon"
+  title_en: "Relationship between cold surge propagation and equatorial waves"
+  title_id: "Hubungan propagasi cold surge dengan gelombang ekuatorial"
+
+- name: "Yogi Sahat Maruli Simanjuntak"
+  degree: "Master's"
+  year: 2023
+  program: "Earth Sciences"
+  role: "Co-supervisor"
+  theme: "Hydrology and floods"
+  title_en: "Spatio-temporal analysis of the rainfall behind the 1986 South Bandung flood, with rainfall uncertainty and hydrodynamic simulation"
+  title_id: "Analisis spasio-temporal curah hujan penyebab banjir Bandung Selatan tahun 1986 dengan memperhitungkan ketidakpastian curah hujan dan simulasi hidrodinamik"
+
+- name: "Andika"
+  degree: "Master's"
+  year: 2022
+  program: "Earth Sciences"
+  role: "Co-supervisor"
+  theme: "Climate variability (ENSO, IOD, MJO)"
+  title_en: "Influence of equatorial Rossby waves on moisture transport and MJO propagation over the Maritime Continent"
+  title_id: "Pengaruh gelombang Rossby ekuatorial terhadap transpor kelembapan dan propagasi Madden–Julian Oscillation (MJO) di Benua Maritim Indonesia"
+
+- name: "Emelio Joshia Exaudi L.G."
+  degree: "Bachelor's"
+  year: 2026
+  program: "Meteorology"
+  role: "Co-supervisor"
+  theme: "Hydrology and floods"
+  title_en: "Impact of land-use change on hydrological response in Nusantara using WRF-Hydro"
+  title_id: "Analisis dampak perubahan tata guna lahan terhadap respon hidrologi di kawasan Ibu Kota Nusantara menggunakan model WRF-Hydro"
+
+- name: "Tahta Farid Walidain"
+  degree: "Bachelor's"
+  year: 2026
+  program: "Meteorology"
+  role: "Supervisor"
+  theme: "Weather, climate and energy"
+  title_en: "Production variability and causes of low-solar events at the 10 kWp solar plant of ITB's CAS building"
+  title_id: "Karakterisasi variabilitas produksi dan atribusi kejadian low-solar pada PLTS 10 kWp gedung CAS ITB berbasis indeks kecerahan dan kondisi atmosfer"
+
+- name: "Shofiyyah"
+  degree: "Bachelor's"
+  year: 2026
+  program: "Meteorology"
+  role: "Supervisor"
+  theme: "Observation, data and prediction"
+  title_en: "Temporal and spatial performance of gridded rainfall datasets in Indonesia, 2001–2020"
+  title_id: "Variasi performa secara temporal dan spasial pada berbagai data gridded curah hujan di Indonesia periode 2001–2020"
+
+- name: "Irfan Muhammad"
+  degree: "Bachelor's"
+  year: 2026
+  program: "Meteorology"
+  role: "Supervisor"
+  theme: "Observation, data and prediction"
+  title_en: "Evaluation of ERA5 and ERA5-Land temperature in the Bandung Basin using automatic weather stations"
+  title_id: "Evaluasi data temperatur ERA5 dan ERA5-Land di Cekungan Bandung menggunakan data observasi Automatic Weather Station (AWS)"
+
+- name: "Roudhotul Jannah"
+  degree: "Bachelor's"
+  year: 2026
+  program: "Meteorology"
+  role: "Supervisor"
+  theme: "Weather, climate and energy"
+  title_en: "Experimental study of rainfall intensity effects on photovoltaic module performance at different dust thicknesses"
+  title_id: "Studi eksperimental pengaruh berbagai simulasi intensitas hujan terhadap kinerja dan performa modul fotovoltaik pada berbagai tingkat ketebalan debu"
+
+- name: "Anjani Athaya Rajiyyah"
+  degree: "Bachelor's"
+  year: 2026
+  program: "Oceanography"
+  role: "Co-supervisor"
+  theme: "Ocean and air-sea interaction"
+  title_en: "Ocean response of Indonesian waters to two types of multi-year La Niña (1998–2001 and 2020–2023) using MITgcm"
+  title_id: "Studi komparatif respons dinamika oseanografi perairan Indonesia terhadap dua tipe multi-year La Niña (1998–2001 dan 2020–2023) menggunakan model hindcast MITgcm"
+
+- name: "Serra Syarifah Novarina"
+  degree: "Bachelor's"
+  year: 2026
+  program: "Meteorology"
+  role: "Supervisor"
+  theme: "Weather, climate and energy"
+  title_en: "Evaluation of the ArcGIS Solar Radiation Toolset with adjusted transmissivity and diffuse proportion"
+  title_id: "Evaluasi kinerja Solar Radiation Toolset dalam ArcGIS melalui penyesuaian parameter transmisivitas dan proporsi difus"
+
+- name: "Pretty Yuni"
+  degree: "Bachelor's"
+  year: 2026
+  program: "Meteorology"
+  role: "Supervisor"
+  theme: "Ocean and air-sea interaction"
+  title_en: "Physical mechanisms of the warm sea surface temperature anomaly in Indonesian waters in August 2025"
+  title_id: "Analisis mekanisme fisis pembentukan anomali panas suhu permukaan laut di perairan Indonesia pada Agustus 2025"
+
+- name: "Rizma Dwinanda Prawira"
+  degree: "Bachelor's"
+  year: 2026
+  program: "Meteorology"
+  role: "Supervisor"
+  theme: "Climate variability (ENSO, IOD, MJO)"
+  title_en: "Changes in the relationship between DJF rainfall and ENSO over the Maritime Continent"
+  title_id: "Identifikasi perubahan hubungan curah hujan dengan sinyal ENSO pada musim DJF di Benua Maritim"
+
+- name: "Kannitha Faustina S. Sulasono"
+  degree: "Bachelor's"
+  year: 2026
+  program: "Oceanography"
+  role: "Co-supervisor"
+  theme: "Ocean and air-sea interaction"
+  title_en: "Ocean response of Indonesian waters to the 1997/98 and 2015/16 super El Niño events using MITgcm"
+  title_id: "Studi komparatif respons dinamika oseanografi perairan Indonesia terhadap dua kejadian super El Niño 1997/98 dan 2015/16 menggunakan model hindcast MITgcm"
+
+- name: "Nuran Dhiya Annafi"
+  degree: "Bachelor's"
+  year: 2026
+  program: "Meteorology"
+  role: "Supervisor"
+  theme: "Extreme weather and rainfall"
+  title_en: "Drivers of the August 2025 wet dry-season over the Indonesian Maritime Continent"
+  title_id: "Identifikasi faktor pemicu fenomena kemarau basah Agustus tahun 2025 di Benua Maritim Indonesia"
+
+- name: "Muammar Irza Choirruzzat"
+  degree: "Bachelor's"
+  year: 2026
+  program: "Meteorology"
+  role: "Supervisor"
+  theme: "Hydrology and floods"
+  title_en: "MR-FLOWS: an integrated information system for flood mitigation in the Majalaya catchment"
+  title_id: "MR-FLOWS: sistem informasi terintegrasi untuk mitigasi luapan banjir di DAS Majalaya"
+
+- name: "Ray Sanjaya Habungaran S"
+  degree: "Bachelor's"
+  year: 2025
+  program: "Meteorology"
+  role: "Supervisor"
+  theme: "Observation, data and prediction"
+  title_en: "Gradient boosting for subseasonal-to-seasonal rainfall prediction in Jakarta and Bandung"
+  title_id: "Penerapan algoritma gradient boosting dalam model prediksi curah hujan subseasonal to seasonal (S2S) di Jakarta dan Bandung"
+
+- name: "La Ode Muhammad Abin Akbar"
+  degree: "Bachelor's"
+  year: 2025
+  program: "Meteorology"
+  role: "Co-supervisor"
+  theme: "Observation, data and prediction"
+  title_en: "Satellite- and AI-based weather information system for the Bandung Basin on web and mobile"
+  title_id: "Sistem informasi cuaca berbasis satelit dan artificial intelligence untuk wilayah Cekungan Bandung dalam platform website dan mobile"
+
+- name: "Latifa Hanum Zain"
+  degree: "Bachelor's"
+  year: 2025
+  program: "Meteorology"
+  role: "Co-supervisor"
+  theme: "Air quality and dispersion"
+  title_en: "Temporal and vertical variation of PM2.5 in East Jakarta in the 2022 dry season from multilevel observations"
+  title_id: "Studi variasi temporal dan vertikal PM2.5 di Jakarta Timur pada musim kering 2022 berdasarkan hasil observasi multilevel"
+
+- name: "Shulhan Al Khalidy"
+  degree: "Bachelor's"
+  year: 2025
+  program: "Meteorology"
+  role: "Supervisor"
+  theme: "Extreme weather and rainfall"
+  title_en: "Distribution of climate hazards (extreme heat, extreme rainfall, drought) in Indonesia by administrative region, population density and nighttime light"
+  title_id: "Analisis sebaran climate hazard: panas ekstrem, curah hujan ekstrem, dan kekeringan berdasarkan wilayah administratif serta indikator kepadatan penduduk dan nighttime light di Indonesia"
+
+- name: "Moh. Adli Daffa Amrullah"
+  degree: "Bachelor's"
+  year: 2025
+  program: "Oceanography"
+  role: "Co-supervisor"
+  theme: "Ocean and air-sea interaction"
+  title_en: "Hypothetical El Niño climatology of Indonesian waters using MITgcm"
+  title_id: "Kondisi hipotetik klimatologi pada periode El Niño di perairan Indonesia dengan menggunakan MITgcm"
+
+- name: "Rizky Aulia Rahayu"
+  degree: "Bachelor's"
+  year: 2025
+  program: "Meteorology"
+  role: "Supervisor"
+  theme: "Climate change"
+  title_en: "Projected effects of land-cover and climate change on rainfall patterns in Nusantara using pseudo global warming"
+  title_id: "Proyeksi pengaruh perubahan tutupan lahan dan perubahan iklim terhadap pola hujan di Ibu Kota Nusantara menggunakan metode pseudo global warming"
+
+- name: "Alfiah Rizqi Ramdhini"
+  degree: "Bachelor's"
+  year: 2025
+  program: "Meteorology"
+  role: "Supervisor"
+  theme: "Observation, data and prediction"
+  title_en: "Homogeneity adjustment test of in-situ rainfall observations in Sulawesi"
+  title_id: "Homogeneity adjustment test terhadap data observasi curah hujan in-situ di Pulau Sulawesi"
+
+- name: "Hafidz Pradikta"
+  degree: "Bachelor's"
+  year: 2024
+  program: "Meteorology"
+  role: "Co-supervisor"
+  theme: "Extreme weather and rainfall"
+  title_en: "Simulation of topography-induced double-peak wet-season rainfall in western Java"
+  title_id: "Simulasi pola curah hujan dua puncak saat musim hujan di Jawa bagian barat akibat topografi"
+
+- name: "Catherine Feodora Santoso"
+  degree: "Bachelor's"
+  year: 2024
+  program: "Meteorology"
+  role: "Co-supervisor"
+  theme: "Weather, climate and energy"
+  title_en: "Use of subseasonal hub-height wind prediction at the Sidrap I wind farm, South Sulawesi"
+  title_id: "Pemanfaatan prediksi angin skala subseasonal pada ketinggian hub di PLTB Sidrap I, Sulawesi Selatan"
+
+- name: "Anita Sari"
+  degree: "Bachelor's"
+  year: 2024
+  program: "Oceanography"
+  role: "Co-supervisor"
+  theme: "Ocean and air-sea interaction"
+  title_en: "Metocean parameters influencing tidal flooding in Semarang, Central Java"
+  title_id: "Identifikasi parameter metocean yang memengaruhi banjir rob di Kota Semarang, Jawa Tengah, Indonesia"
+
+- name: "Winnilaswita Wijaya"
+  degree: "Bachelor's"
+  year: 2024
+  program: "Meteorology"
+  role: "Supervisor"
+  theme: "Climate change"
+  title_en: "Regional climate change projection for Nusantara using pseudo global warming"
+  title_id: "Proyeksi perubahan iklim regional di Ibu Kota Negara Baru Nusantara (IKN) dengan pendekatan pseudo-global warming (PGW)"
+
+- name: "Mochamad Taufan Hidayat"
+  degree: "Bachelor's"
+  year: 2024
+  program: "Meteorology"
+  role: "Co-supervisor"
+  theme: "Air quality and dispersion"
+  title_en: "Influence of meteorological parameters on PM2.5 in Greater Bandung in 2023"
+  title_id: "Analisis pengaruh parameter meteorologi terhadap konsentrasi PM2.5 di Bandung Raya pada tahun 2023"
+
+- name: "Aliffia Dian Safitri"
+  degree: "Bachelor's"
+  year: 2024
+  program: "Meteorology"
+  role: "Supervisor"
+  theme: "Air quality and dispersion"
+  title_en: "Simulated sea breeze effects on PM2.5 distribution in Jakarta using WRF-Chem"
+  title_id: "Simulasi pengaruh sea breeze terhadap sebaran PM2.5 di DKI Jakarta dengan menggunakan WRF-Chem"
+
+- name: "Kidung Kinanti"
+  degree: "Bachelor's"
+  year: 2024
+  program: "Meteorology"
+  role: "Supervisor"
+  theme: "Wind and aviation weather"
+  title_en: "Geomorphological and surface aerodynamic effects on the relationship between maximum and mean wind speed"
+  title_id: "Analisis pengaruh faktor geomorfologi dan surface aerodynamics terhadap hubungan antara kecepatan angin maksimum dan rata-rata"
+
+- name: "Rossi Tiara Sutrisno"
+  degree: "Bachelor's"
+  year: 2024
+  program: "Meteorology"
+  role: "Co-supervisor"
+  theme: "Air quality and dispersion"
+  title_en: "Rainfall influence on seasonal PM2.5 variation in Medan"
+  title_id: "Analisis pengaruh curah hujan terhadap variasi musiman konsentrasi PM2.5 di Kota Medan"
+
+- name: "Ahlil Ilmar Batuparan"
+  degree: "Bachelor's"
+  year: 2024
+  program: "Meteorology"
+  role: "Supervisor"
+  theme: "Cold surges and monsoon"
+  title_en: "Turbulent flux variation caused by CENS in Jakarta"
+  title_id: "Analisis variasi fluks turbulensi akibat cross equatorial northerly surge (CENS) di Jakarta"
+
+- name: "Friska Chania"
+  degree: "Bachelor's"
+  year: 2024
+  program: "Meteorology"
+  role: "Co-supervisor"
+  theme: "Climate variability (ENSO, IOD, MJO)"
+  title_en: "Evaluation of the Climate Forecast System in predicting the MJO during boreal winter"
+  title_id: "Evaluasi model Climate Forecast System (CFS) dalam prediksi Madden–Julian Oscillation (MJO) saat boreal winter"
+
+- name: "Ahmad Harits Abdurrahman"
+  degree: "Bachelor's"
+  year: 2023
+  program: "Meteorology"
+  role: "Supervisor"
+  theme: "Wind and aviation weather"
+  title_en: "Evaluation and correction of ERA5 100 m wind speed using SODAR (South Tangerang)"
+  title_id: "Evaluasi dan koreksi kecepatan angin ERA5 100 m di Indonesia menggunakan SODAR (studi kasus: Tangerang Selatan)"
+
+- name: "Akhmad Hilmi Mahmuda"
+  degree: "Bachelor's"
+  year: 2023
+  program: "Meteorology"
+  role: "Supervisor"
+  theme: "Wind and aviation weather"
+  title_en: "Wind profile variability from SODAR data in South Tangerang"
+  title_id: "Analisis variabilitas profil angin dari data SODAR di Tangerang Selatan"
+
+- name: "Dwina Nugraha"
+  degree: "Bachelor's"
+  year: 2023
+  program: "Meteorology"
+  role: "Supervisor"
+  theme: "Observation, data and prediction"
+  title_en: "Performance of NMME-2 subseasonal-to-seasonal rainfall prediction in Indonesia"
+  title_id: "Evaluasi performa prediksi curah hujan subseasonal to seasonal (S2S) model NMME-2 di Indonesia"
+
+- name: "Lidya Nur Assifa"
+  degree: "Bachelor's"
+  year: 2023
+  program: "Meteorology"
+  role: "Co-supervisor"
+  theme: "Air quality and dispersion"
+  title_en: "Extreme PM2.5 values and related meteorological variables in East Jakarta (June-August 2022)"
+  title_id: "Karakteristik nilai ekstrem PM2.5 dengan variabel meteorologi yang mempengaruhinya di Jakarta Timur (studi kasus: Juni-Agustus 2022)"
+
+- name: "Aulya Sevina Danurlintang"
+  degree: "Bachelor's"
+  year: 2023
+  program: "Meteorology"
+  role: "Supervisor"
+  theme: "Cold surges and monsoon"
+  title_en: "Long-term changes in CENS characteristics under historical and future climate"
+  title_id: "Identifikasi perubahan karakteristik cross-equatorial northerly surge (CENS) jangka panjang dari kondisi iklim historis dan masa depan"
+
+- name: "Brilliana Qorina Matin"
+  degree: "Bachelor's"
+  year: 2023
+  program: "Meteorology"
+  role: "Co-supervisor"
+  theme: "Cold surges and monsoon"
+  title_en: "Topographic influence on rainfall patterns in western Java during CENS"
+  title_id: "Pengaruh topografi terhadap pola curah hujan di Pulau Jawa bagian barat pada saat fenomena cross-equatorial northerly surge"
+
+- name: "Zikrina Firdausyah Machfud"
+  degree: "Bachelor's"
+  year: 2023
+  program: "Meteorology"
+  role: "Supervisor"
+  theme: "Observation, data and prediction"
+  title_en: "Weather prediction with GNSS precipitable water vapor and zenith tropospheric delay assimilation (Jakarta flood, 1 January 2020)"
+  title_id: "Perbandingan hasil prediksi cuaca menggunakan asimilasi data precipitable water vapor dan zenith tropospheric delay dari GNSS (studi kasus: banjir Jakarta 1 Januari 2020)"
+
+- name: "Rahastuti Tiara Adysti"
+  degree: "Bachelor's"
+  year: 2023
+  program: "Meteorology"
+  role: "Supervisor"
+  theme: "Climate change"
+  title_en: "Simulated impact of land-cover change on wind patterns and circulation in Indonesia's new capital"
+  title_id: "Simulasi dampak perubahan tutupan lahan terhadap pola dan sirkulasi angin di Ibu Kota Negara Baru Indonesia"
+
+- name: "Muhamad Bahrul Ulum"
+  degree: "Bachelor's"
+  year: 2023
+  program: "Meteorology"
+  role: "Co-supervisor"
+  theme: "Air quality and dispersion"
+  title_en: "Effects of CENS rainfall and wind speed on PM2.5 in Jakarta and Bandung (December 2021–February 2022)"
+  title_id: "Analisis pengaruh curah hujan dan kecepatan angin akibat cross-equatorial northerly surge terhadap PM2.5 di Jakarta dan Bandung (studi kasus: Desember 2021–Februari 2022)"
+
+- name: "Faiza Salsabila Sahda"
+  degree: "Bachelor's"
+  year: 2023
+  program: "Meteorology"
+  role: "Supervisor"
+  theme: "Wind and aviation weather"
+  title_en: "Evaluation of visibility prediction for aviation safety (Kertajati Airport)"
+  title_id: "Evaluasi prediksi visibilitas untuk keamanan transportasi udara di Indonesia (studi kasus: Bandara Kertajati)"
+
+- name: "Rizhqa Enhakhoirunnisa"
+  degree: "Bachelor's"
+  year: 2023
+  program: "Meteorology"
+  role: "Co-supervisor"
+  theme: "Air quality and dispersion"
+  title_en: "Performance of WRF-Chem in Jakarta (7–9 July 2021)"
+  title_id: "Analisis performa model Weather Research and Forecasting Chemistry (WRF-Chem) di wilayah DKI Jakarta (studi kasus: 7–9 Juli 2021)"
+
+- name: "Muhammad Fathoni Averosyani"
+  degree: "Bachelor's"
+  year: 2023
+  program: "Meteorology"
+  role: "Supervisor"
+  theme: "Extreme weather and rainfall"
+  title_en: "Hot weather in Bandung in April-May 2023"
+  title_id: "Analisis cuaca panas pada bulan April-Mei 2023 di Bandung"
+
+- name: "Sabri Yongsi Putra"
+  degree: "Bachelor's"
+  year: 2023
+  program: "Meteorology"
+  role: "Co-supervisor"
+  theme: "Air quality and dispersion"
+  title_en: "Numerical simulation of topographic effects on pollutants in the Bandung Basin using WRF-Chem"
+  title_id: "Simulasi numerik pengaruh topografi terhadap polutan di Cekungan Bandung menggunakan model WRF-Chem"
+
+- name: "Arya Pangga Dipa"
+  degree: "Bachelor's"
+  year: 2023
+  program: "Meteorology"
+  role: "Co-supervisor"
+  theme: "Weather, climate and energy"
+  title_en: "Statistical relationship between ENSO and wind energy potential in East Nusa Tenggara"
+  title_id: "Analisis statistik hubungan fenomena ENSO dengan potensi produksi energi bayu di Nusa Tenggara Timur"
+
+- name: "Fenny Kartika"
+  degree: "Bachelor's"
+  year: 2023
+  program: "Meteorology"
+  role: "Supervisor"
+  theme: "Climate change"
+  title_en: "Bias correction of rainfall from the CCAM regional climate model over Java"
+  title_id: "Koreksi bias curah hujan dari luaran model iklim regional CCAM di Pulau Jawa"
+
+- name: "Mega Restu Utari"
+  degree: "Bachelor's"
+  year: 2023
+  program: "Meteorology"
+  role: "Supervisor"
+  theme: "Observation, data and prediction"
+  title_en: "Evaluation of the diurnal rainfall cycle in ERA-Interim and ERA5 over western Java"
+  title_id: "Evaluasi data reanalisis ERA-Interim dan ERA5 terhadap siklus diurnal curah hujan di Jawa bagian barat"
+
+- name: "Kiki Andini"
+  degree: "Bachelor's"
+  year: 2022
+  program: "Meteorology"
+  role: "Supervisor"
+  theme: "Climate variability (ENSO, IOD, MJO)"
+  title_en: "Predictor regions for rainfall variability in northern Sumatra"
+  title_id: "Penentuan wilayah prediktor yang mempengaruhi variabilitas curah hujan di Sumatra bagian utara"
+
+- name: "Naufal Ridho Pribadi"
+  degree: "Bachelor's"
+  year: 2022
+  program: "Meteorology"
+  role: "Supervisor"
+  theme: "Observation, data and prediction"
+  title_en: "Anomalous water gain in digital evaporimeter observations"
+  title_id: "Anomali penambahan air pada pengamatan evaporimeter digital"
+
+- name: "Hartono Wijaya"
+  degree: "Bachelor's"
+  year: 2022
+  program: "Meteorology"
+  role: "Co-supervisor"
+  theme: "Climate change"
+  title_en: "Projected changes in annual rainfall zones over the Maritime Continent under global warming"
+  title_id: "Proyeksi perubahan zonasi pola hujan anual di Benua Maritim dalam pemanasan global"
+
+- name: "Rani Mulyani"
+  degree: "Bachelor's"
+  year: 2022
+  program: "Meteorology"
+  role: "Supervisor"
+  theme: "Ocean and air-sea interaction"
+  title_en: "Dominant sea surface temperature patterns in the Indian Ocean by season"
+  title_id: "Pola dominan suhu permukaan laut di Samudera Hindia pada musim yang berbeda"
+
+- name: "Rival Aulia Ramadhani"
+  degree: "Bachelor's"
+  year: 2022
+  program: "Meteorology"
+  role: "Supervisor"
+  theme: "Climate variability (ENSO, IOD, MJO)"
+  title_en: "Differences in El Niño impacts on Maritime Continent rainfall using the Linear Baroclinic Model"
+  title_id: "Analisis perbedaan dampak El Niño terhadap curah hujan di Benua Maritim dengan model iklim global Linear Baroclinic Model (LBM)"
+
+- name: "Dwikita Ichsana"
+  degree: "Bachelor's"
+  year: 2022
+  program: "Meteorology"
+  role: "Co-supervisor"
+  theme: "Wind and aviation weather"
+  title_en: "Diurnal wind speed patterns in the wet and dry seasons (Hamba Praing, Sumba)"
+  title_id: "Analisis perbedaan pola kecepatan angin diurnal saat musim hujan dan kemarau (studi kasus: Hamba Praing, Pulau Sumba)"
+
+- name: "Mochammad Yogaswara"
+  degree: "Bachelor's"
+  year: 2022
+  program: "Meteorology"
+  role: "Co-supervisor"
+  theme: "Extreme weather and rainfall"
+  title_en: "Extreme rainfall anomalies in Indonesia in August 2021"
+  title_id: "Analisis anomali curah hujan ekstrem di Indonesia saat bulan Agustus 2021"
+
+- name: "Mohammad Ikhsanatsil"
+  degree: "Bachelor's"
+  year: 2022
+  program: "Meteorology"
+  role: "Co-supervisor"
+  theme: "Climate variability (ENSO, IOD, MJO)"
+  title_en: "Data processing experiments on the diversity of MJO propagation"
+  title_id: "Eksperimen pengolahan data untuk mengetahui keberagaman propagasi Madden–Julian Oscillation (MJO)"
+
+- name: "Frank Leonard Tansaulu"
+  degree: "Bachelor's"
+  year: 2022
+  program: "Meteorology"
+  role: "Supervisor"
+  theme: "Observation, data and prediction"
+  title_en: "Rain detection and prediction from ground-based cloud images using machine learning (Majalaya)"
+  title_id: "Deteksi dan prediksi kejadian hujan berdasarkan citra awan dari permukaan menggunakan machine learning model (studi kasus: Majalaya)"
+
+- name: "Yanuar Rizky Ramadhan"
+  degree: "Bachelor's"
+  year: 2022
+  program: "Meteorology"
+  role: "Co-supervisor"
+  theme: "Observation, data and prediction"
+  title_en: "Short-term rain prediction from satellite images using a convolutional neural network (Majalaya)"
+  title_id: "Prediksi hujan jangka pendek berbasis citra satelit menggunakan convolutional neural network (CNN) (studi kasus: Kecamatan Majalaya dan sekitarnya)"
+
+- name: "Muhammad Rafid Zulfikar"
+  degree: "Bachelor's"
+  year: 2022
+  program: "Meteorology"
+  role: "Supervisor"
+  theme: "Wind and aviation weather"
+  title_en: "WRF wind gust parameterization for convective and non-convective systems (Kertajati Airport)"
+  title_id: "Parameterisasi wind gust dari model WRF untuk sistem konvektif dan non-konvektif (studi kasus: Bandara Kertajati, Jawa Barat)"
+
+- name: "Taufiq Andrian"
+  degree: "Bachelor's"
+  year: 2022
+  program: "Meteorology"
+  role: "Supervisor"
+  theme: "Air quality and dispersion"
+  title_en: "Modelling volcanic ash deposition from the 2019 Tangkuban Perahu eruption"
+  title_id: "Pemodelan sebaran endapan abu vulkanik studi kasus: letusan Gunung Tangkuban Perahu tahun 2019"
+
+- name: "Shinta Amalia Solihat"
+  degree: "Bachelor's"
+  year: 2022
+  program: "Meteorology"
+  role: "Co-supervisor"
+  theme: "Urban and human climate"
+  title_en: "Thermal comfort indices and daily prediction for outdoor activity in Bandung"
+  title_id: "Evaluasi indeks kenyamanan termal dan prediksi harian tingkat kenyamanan termal terhadap aktivitas luar ruang di Kota Bandung (studi kasus: Lapangan Batununggal)"
+
+- name: "Yari Rinaldi"
+  degree: "Bachelor's"
+  year: 2022
+  program: "Meteorology"
+  role: "Co-supervisor"
+  theme: "Observation, data and prediction"
+  title_en: "Correction of satellite rainfall against surface observations (Bandung)"
+  title_id: "Koreksi curah hujan menggunakan data satelit terhadap observasi permukaan (studi kasus: Bandung, Jawa Barat)"
+
+- name: "Fransiska Anggraini Hanifah"
+  degree: "Bachelor's"
+  year: 2022
+  program: "Meteorology"
+  role: "Co-supervisor"
+  theme: "Weather, climate and energy"
+  title_en: "Wind farm effects on local meteorology in a planned wind power area using WRF"
+  title_id: "Analisis pengaruh ladang angin terhadap kondisi meteorologi pada wilayah perencanaan PLTB menggunakan model Weather Research and Forecasting (WRF)"
+
+- name: "Azora Flowrenza"
+  degree: "Bachelor's"
+  year: 2022
+  program: "Meteorology"
+  role: "Co-supervisor"
+  theme: "Extreme weather and rainfall"
+  title_en: "Synoptic- and planetary-scale phenomena associated with extreme rainfall in Jakarta"
+  title_id: "Analisis fenomena meteorologi skala sinoptik dan skala planeter yang berasosiasi dengan kejadian hujan ekstrem di DKI Jakarta"
+
+- name: "Muhammad Chavez Assad Patriot"
+  degree: "Bachelor's"
+  year: 2022
+  program: "Meteorology"
+  role: "Supervisor"
+  theme: "Observation, data and prediction"
+  title_en: "Radar-based quantitative precipitation estimation with Q-matching correction in East Java"
+  title_id: "Estimasi presipitasi kuantitatif (QPE) berdasarkan data radar dengan koreksi Q-matching di Jawa Timur"
+
+- name: "Narizka Nanda Purwadani"
+  degree: "Bachelor's"
+  year: 2022
+  program: "Meteorology"
+  role: "Co-supervisor"
+  theme: "Extreme weather and rainfall"
+  title_en: "Spatial patterns of DJF extreme rainfall over Kalimantan using clustering"
+  title_id: "Identifikasi pola spasial curah hujan ekstrem di Pulau Kalimantan pada musim Desember-Januari-Februari menggunakan metode clustering"
+
+- name: "Aulia Rahmadyanti"
+  degree: "Bachelor's"
+  year: 2022
+  program: "Meteorology"
+  role: "Supervisor"
+  theme: "Air quality and dispersion"
+  title_en: "Influence of Tropical Cyclone Cempaka on volcanic ash dispersion from the November 2017 Mount Agung eruption"
+  title_id: "Analisis pengaruh siklon tropis Cempaka terhadap sebaran abu vulkanik pada letusan Gunung Agung November 2017"
+
+- name: "Raffandy Tryanda"
+  degree: "Bachelor's"
+  year: 2022
+  program: "Meteorology"
+  role: "Co-supervisor"
+  theme: "Observation, data and prediction"
+  title_en: "Quality control method for minute-scale automatic weather station data (Bandung Regency)"
+  title_id: "Pengembangan metode pengendalian mutu data resolusi temporal skala menitan dari Automatic Weather Station (studi kasus: Kabupaten Bandung)"
+
+- name: "Dini Aulya Rahmi"
+  degree: "Bachelor's"
+  year: 2021
+  program: "Meteorology"
+  role: "Co-supervisor"
+  theme: "Urban and human climate"
+  title_en: "Formation and variation of minimum temperature in the Bandung Basin in 2019 from surface energy balance"
+  title_id: "Pembentukan dan variasi temperatur minimum di Cekungan Bandung tahun 2019 dengan analisis kesetimbangan energi permukaan"
+
+- name: "Gladys Shafura Halimi Pohan"
+  degree: "Bachelor's"
+  year: 2021
+  program: "Meteorology"
+  role: "Supervisor"
+  theme: "Climate variability (ENSO, IOD, MJO)"
+  title_en: "Interannual rainfall variation in northern Sumatra using empirical orthogonal functions"
+  title_id: "Analisis variasi interannual curah hujan Sumatra bagian utara menggunakan Empirical Orthogonal Function (EOF)"
+
+- name: "Chairul Nazli Nasution"
+  degree: "Bachelor's"
+  year: 2021
+  program: "Meteorology"
+  role: "Co-supervisor"
+  theme: "Climate variability (ENSO, IOD, MJO)"
+  title_en: "Post-IOD influence on Indonesian rainfall independent of ENSO"
+  title_id: "Pengaruh pasca-IOD (Indian Ocean Dipole) pada curah hujan di Indonesia yang independen terhadap ENSO (El Niño Southern Oscillation)"
+
+- name: "Aulia Azura"
+  degree: "Bachelor's"
+  year: 2021
+  program: "Meteorology"
+  role: "Co-supervisor"
+  theme: "Extreme weather and rainfall"
+  title_en: "Evaluation of the Rapidly Developing Cumulus Area index for detecting heavy rain in Bandung Regency"
+  title_id: "Evaluasi indeks Rapidly Developing Cumulus Area dalam mendeteksi hujan lebat di Kabupaten Bandung"
+
+- name: "Lutvi Andriani"
+  degree: "Bachelor's"
+  year: 2021
+  program: "Meteorology"
+  role: "Co-supervisor"
+  theme: "Extreme weather and rainfall"
+  title_en: "Convective activity during heavy rain in Jakarta from Himawari-8 and the RDCA index (January 2020 flood)"
+  title_id: "Analisis perubahan aktivitas konvektif pada kejadian hujan lebat di Jakarta menggunakan data Himawari-8 dan indeks RDCA (studi kasus: banjir awal Januari 2020)"
+
+- name: "Rahma Alfina Salsabila"
+  degree: "Bachelor's"
+  year: 2020
+  program: "Meteorology"
+  role: "Co-supervisor"
+  theme: "Climate change"
+  title_en: "Temperature change after the 1991 Pinatubo eruption in CMIP5 models using energy balance analysis"
+  title_id: "Kajian perubahan temperatur luaran model CMIP5 setelah letusan Pinatubo 1991 dengan analisis neraca energi"
+
+- name: "Aldi Krismon"
+  degree: "Bachelor's"
+  year: 2020
+  program: "Meteorology"
+  role: "Co-supervisor"
+  theme: "Cold surges and monsoon"
+  title_en: "Influence of the MJO and cold surges on the diurnal rainfall cycle"
+  title_id: "Pengaruh Madden–Julian Oscillation (MJO) dan cold surge terhadap siklus diurnal curah hujan"
+
+- name: "Desy Bunga Sari"
+  degree: "Bachelor's"
+  year: 2020
+  program: "Meteorology"
+  role: "Co-supervisor"
+  theme: "Climate variability (ENSO, IOD, MJO)"
+  title_en: "Post-IOD influence on Maritime Continent rainfall"
+  title_id: "Pengaruh pasca-IOD (Indian Ocean Dipole) terhadap curah hujan di Benua Maritim"
+
+- name: "Shaffira Cika Nur Fatihah"
+  degree: "Bachelor's"
+  year: 2020
+  program: "Meteorology"
+  role: "Co-supervisor"
+  theme: "Observation, data and prediction"
+  title_en: "Tropospheric water vapor from Himawari-8 and a microwave radiometer profiler"
+  title_id: "Estimasi kandungan uap air di troposfer dari data Himawari-8 / Advanced Himawari Imager (AHI) dan microwave radiometer profiler (MRP)"
+
+- name: "Rafiq Naufal Shidiq"
+  degree: "Bachelor's"
+  year: 2020
+  program: "Meteorology"
+  role: "Co-supervisor"
+  theme: "Urban and human climate"
+  title_en: "Temporal analysis of the surface urban heat island in Jakarta using Google Earth Engine"
+  title_id: "Analisis fenomena surface urban heat island secara temporal di DKI Jakarta menggunakan Google Earth Engine"
+
+- name: "Muhammad Fikri Sigid"
+  degree: "Bachelor's"
+  year: 2020
+  program: "Meteorology"
+  role: "Co-supervisor"
+  theme: "Climate change"
+  title_en: "Changes in rainfall characteristics in West Java, 1921–2010"
+  title_id: "Studi perubahan karakteristik curah hujan di Provinsi Jawa Barat tahun 1921–2010"
+
+- name: "Daniyah Fitri Nuraini"
+  degree: "Bachelor's"
+  year: 2020
+  program: "Meteorology"
+  role: "Co-supervisor"
+  theme: "Air quality and dispersion"
+  title_en: "Volcanic ash detection with Himawari-8 and Sentinel-5P/TROPOMI in clear and cloudy conditions (2018 Soputan and Anak Krakatau eruptions)"
+  title_id: "Pemanfaatan satelit Himawari-8 dan Sentinel-5P/TROPOMI untuk deteksi sebaran abu vulkanik pada kondisi cuaca cerah dan berawan (studi kasus: erupsi Gunung Soputan dan Gunung Anak Krakatau tahun 2018)"
+
+- name: "Faridl Gifari Kertabudi"
+  degree: "Bachelor's"
+  year: 2020
+  program: "Meteorology"
+  role: "Co-supervisor"
+  theme: "Climate variability (ENSO, IOD, MJO)"
+  title_en: "Influence of the Indian Ocean Dipole on MJO propagation over the Maritime Continent"
+  title_id: "Pengaruh fenomena Indian Ocean Dipole terhadap propagasi Madden–Julian Oscillation di Benua Maritim"
+
+- name: "Nur Ayu Gita Hardaning Tiyas"
+  degree: "Bachelor's"
+  year: 2019
+  program: "Meteorology"
+  role: "Co-supervisor"
+  theme: "Air quality and dispersion"
+  title_en: "Seasonal meteorological influence on CO dispersion in Cimahi's industrial area"
+  title_id: "Analisis variasi musiman parameter meteorologi terhadap dispersi gas CO di kawasan industri Kota Cimahi"
+
+- name: "Riggita Putri Damayanti"
+  degree: "Bachelor's"
+  year: 2019
+  program: "Meteorology"
+  role: "Co-supervisor"
+  theme: "Extreme weather and rainfall"
+  title_en: "Vortex analysis over the eastern Indian Ocean using potential vorticity"
+  title_id: "Analisis vortex di Samudera Hindia bagian timur menggunakan vortisitas potensial"
+
+- name: "Briandi Achmad Al Maududi"
+  degree: "Bachelor's"
+  year: 2019
+  program: "Meteorology"
+  role: "Co-supervisor"
+  theme: "Cold surges and monsoon"
+  title_en: "Combined influence of cold surges, the Borneo vortex and the MJO on rainfall in western Indonesia"
+  title_id: "Pengaruh interaksi cold surge, Borneo vortex, dan Madden–Julian Oscillation (MJO) terhadap curah hujan di Indonesia bagian barat"
+
+- name: "Fikri Ramadhan"
+  degree: "Bachelor's"
+  year: 2019
+  program: "Meteorology"
+  role: "Co-supervisor"
+  theme: "Air quality and dispersion"
+  title_en: "Sea breeze influence on NO2 dispersion (Cirebon Power coal plant)"
+  title_id: "Analisis pengaruh angin laut terhadap sebaran emisi NO2 (studi kasus: PLTU Cirebon Power)"

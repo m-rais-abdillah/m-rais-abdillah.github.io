@@ -2,7 +2,7 @@
 title: "Tornado environments derived from ERA5 over Indonesia"
 collection: publications
 category: journal
-author:  Irfans Maulana Firdaus,  Takeshi Yamazaki,  <b>Muhammad Rais Abdillah</b>, 
+author: Irfans Maulana Firdaus, Takeshi Yamazaki, <b>Muhammad Rais Abdillah</b>
 permalink: /publication/2026-10-01-Tornado-environ
 date: 2026-10-01
 venue: 'Geoscience Letters'

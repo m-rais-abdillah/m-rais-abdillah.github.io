@@ -2,7 +2,8 @@
 title: "Tropical–Extratropical Interactions Associated with East Asian Cold Air Outbreaks. Part II: Intraseasonal Variation"
 collection: publications
 category: journal
-author:  <b>Muhammad Rais Abdillah</b>,  Yuki Kanno,  Toshiki Iwasaki, 
+selected: true
+author: <b>Muhammad Rais Abdillah</b>, Yuki Kanno, Toshiki Iwasaki
 permalink: /publication/2018-01-01-TropicalExtratr
 date: 2018-01-01
 venue: 'Journal of Climate'

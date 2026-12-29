@@ -2,7 +2,7 @@
 title: "The Effect of ENSO on Upwelling Intensity in the Seas along the Northern Coast of Papua - Case Study of the 2015–2016 El Niño and the 2010–2011 La Niña Events"
 collection: publications
 category: journal
-author:  Petrik Siano Lesmana,  Anindya Wirasatriya,  Heryoso Setiyono,  Agus Anugroho Suryoputro,  Yusuf Jati Wijaya,  Dwi Haryo Ismunarti,  Dwi Haryanti,  <b>Muhammad Rais Abdillah</b>, 
+author: Petrik Siano Lesmana, Anindya Wirasatriya, Heryoso Setiyono, Agus Anugroho Suryoputro, Yusuf Jati Wijaya, Dwi Haryo Ismunarti, Dwi Haryanti, <b>Muhammad Rais Abdillah</b>
 permalink: /publication/2024-02-01-The-Effect-of-E
 date: 2024-02-01
 venue: 'Ecological Engineering &amp; Environmental Technology'

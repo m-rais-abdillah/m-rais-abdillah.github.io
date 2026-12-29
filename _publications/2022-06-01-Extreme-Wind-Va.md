@@ -2,7 +2,8 @@
 title: "Extreme Wind Variability and Wind Map Development in Western Java, Indonesia"
 collection: publications
 category: journal
-author:  <b>Muhammad Rais Abdillah</b>,  Prasanti Widyasih Sarli,  Hafidz Rizky Firmansyah,  Anjar Dimara Sakti,  Faiz Rohman Fajary,  Robi Muharsyah,  Gian Gardian Sudarman, 
+selected: true
+author: <b>Muhammad Rais Abdillah</b>, Prasanti Widyasih Sarli, Hafidz Rizky Firmansyah, Anjar Dimara Sakti, Faiz Rohman Fajary, Robi Muharsyah, Gian Gardian Sudarman
 permalink: /publication/2022-06-01-Extreme-Wind-Va
 date: 2022-06-01
 venue: 'International Journal of Disaster Risk Science'

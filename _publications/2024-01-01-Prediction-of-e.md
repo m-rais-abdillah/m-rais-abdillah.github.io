@@ -2,7 +2,7 @@
 title: "Prediction of extreme rain in Kototabang using Himawari-8 satellite based on differences in cloud brightness temperature"
 collection: publications
 category: journal
-author:  Nining Jumianti,  Marzuki Marzuki,  Helmi Yusnaini,  Ravidho Ramadhan,  Wendi Harjupa,  Elfira Saufina,  Fadli Nauval,  Risyanto Risyanto,  Anjar Dimara Sakti,  <b>Muhammad Rais Abdillah</b>,  Prasanti Widyasih Sarli, 
+author: Nining Jumianti, Marzuki Marzuki, Helmi Yusnaini, Ravidho Ramadhan, Wendi Harjupa, Elfira Saufina, Fadli Nauval, Risyanto Risyanto, Anjar Dimara Sakti, <b>Muhammad Rais Abdillah</b>, Prasanti Widyasih Sarli
 permalink: /publication/2024-01-01-Prediction-of-e
 date: 2024-01-01
 venue: 'Remote Sensing Applications: Society and Environment'

@@ -2,7 +2,7 @@
 title: "Indicators and trends of polar cold airmass"
 collection: publications
 category: journal
-author:  Yuki Kanno,  John E Walsh,  <b>Muhammad R Abdillah</b>,  Junpei Yamaguchi,  Toshiki Iwasaki, 
+author: Yuki Kanno, John E Walsh, <b>Muhammad R Abdillah</b>, Junpei Yamaguchi, Toshiki Iwasaki
 permalink: /publication/2019-02-01-Indicators-and-
 date: 2019-02-01
 venue: 'Environmental Research Letters'
